@@ -1,22 +1,40 @@
 :root,
 .visual-refresh,
+.visual-refresh.theme-dark {
+  --rgb-background: 0, 9, 0;
+  --rgb-close-button: 212, 18, 39;
+  --rgb-online-color: 57, 255, 20;
+  --rgb-afk-color: 255, 255, 51;
+  --rgb-dnd-color: 255, 0, 0;
+  --rgb-streaming-color: 188, 19, 254;
+  --transition-time: 0.3s;
+  --background-image: unset;
+  --background-position: center;
+  --background-size: cover;
+  --background-blur: 5px;
+  --background-brightness: 100%;
+  --show-original-title: 0;
+  --show-custom-title: 1;
+  --custom-title-text: "ROBCO Industries (tm)";
+  --custom-title-font-size: 16px;
+  --custom-title-font-weight: bold;
+  --custom-title-margin-top: 0px;
+  --custom-title-margin-left: 0px;
+}
+
+:root,
+.visual-refresh,
 .visual-refresh.theme-dark,
 .theme-dark.theme-dark,
 .theme-midnight.theme-midnight,
 .theme-darker.theme-darker {
   --highlight: rgb(var(--rgb-highlight));
-  --rgb-background: 0, 9, 0;
   --background: rgb(var(--rgb-background));
   --text: rgb(var(--rgb-text));
-  --rgb-close-button: 212, 18, 39;
   --close-button: rgb(var(--rgb-close-button));
-  --rgb-online-color: 57, 255, 20;
   --online-color: rgb(var(--rgb-online-color));
-  --rgb-afk-color: 255, 255, 51;
   --afk-color: rgb(var(--rgb-afk-color));
-  --rgb-dnd-color: 255, 0, 0;
   --dnd-color: rgb(var(--rgb-dnd-color));
-  --rgb-streaming-color: 188, 19, 254;
   --streaming-color: rgb(var(--rgb-streaming-color));
 
   --scrollbar-thin-thumb: var(--highlight);
@@ -25,22 +43,6 @@
   --scrollbar-thin-track: transparent;
   --scrollbar-auto-track: transparent;
   --scrollbar-auto-scrollbar-color-track: transparent;
-
-  --transition-time: 0.3s;
-
-  --background-image: unset;
-  --background-position: center;
-  --background-size: cover;
-  --background-blur: 5px;
-  --background-brightness: 100%;
-
-  --show-original-title: 0;
-  --show-custom-title: 1;
-  --custom-title-text: "ROBCO Industries (tm)";
-  --custom-title-font-size: 16px;
-  --custom-title-font-weight: bold;
-  --custom-title-margin-top: 0px;
-  --custom-title-margin-left: 0px;
 
   /* --== Modifying some default variables ==-- */
 
